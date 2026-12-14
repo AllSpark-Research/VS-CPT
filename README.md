@@ -1,5 +1,4 @@
 <div align="center">
-  <h1>VS-CPT</h1>
   <h3>Learning to See from Chains of Thought<br>Selective Visual Updates for Multimodal Continual Pre-training</h3>
   <p><a href="https://github.com/AllSpark-Research"><strong>AllSpark Research</strong></a> · Official implementation</p>
   <p>
