@@ -1,0 +1,14 @@
+ms-swift==4.4.2
+mcore-bridge==1.6.0
+megatron-core==0.16.0
+transformers==5.3.0
+qwen-vl-utils>=0.0.14
+uniseg==0.10.0
+tensorboard
+flash-attn-4==4.0.0b41
+nvidia-cutlass-dsl==4.7.0
+nvidia-cutlass-dsl-libs-base==4.7.0
+nvidia-cutlass-dsl-libs-cu12==4.7.0
+quack-kernels==0.6.5
+apache-tvm-ffi==0.1.11
+torch-c-dlpack-ext==0.1.5

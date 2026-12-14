@@ -1,0 +1,12 @@
+# Use a B300-compatible CUDA PyTorch image; do not replace its torch/torchvision.
+transformers==5.4.0
+peft==0.18.1
+accelerate==1.15.0
+tokenizers==0.22.2
+safetensors==0.8.0
+qwen-vl-utils>=0.0.14
+Pillow>=12.1.1
+numpy>=2.2.6
+av>=16.1.0
+tqdm
+regex

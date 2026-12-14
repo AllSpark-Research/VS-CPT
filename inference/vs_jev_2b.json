@@ -1,0 +1,12 @@
+{
+  "lora_rank": 32,
+  "lora_alpha": 64,
+  "projection_dim": 256,
+  "dtype": "bf16",
+  "attn_implementation": "sdpa",
+  "media_kwargs": {
+    "max_frames": 128,
+    "min_pixels": 3136,
+    "max_pixels": 65536
+  }
+}
