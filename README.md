@@ -187,13 +187,10 @@ For new inputs, use one JSON object per line with `question`, `trace`, and an `i
 If you use VS-CPT in your research, please cite [our paper](https://arxiv.org/abs/2612.32767).
 
 ```bibtex
-@misc{xie2026learningchainsthoughtselective,
-  title = {Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training},
-  author = {Jiancong Xie and Shijun Wan and Jiaohao Xu and Yahui Liu and Fan Gao and Hui Zhang and Dongyang Ma and Jiaqi Feng and Hongxiang Jiang and Qixiong Wang and Xi Xiang and Maofei Que and Yuedong Yang and Mu Chuan},
-  year = {2026},
-  eprint = {2612.32767},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.CV},
-  url = {https://arxiv.org/abs/2612.32767},
+@article{xie2026learning,
+  title   = {Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training},
+  author  = {Xie, Jiancong and Wan, Shijun and Xu, Jiaohao and Liu, Yahui and Gao, Fan and Zhang, Hui and Ma, Dongyang and Feng, Jiaqi and Jiang, Hongxiang and Wang, Qixiong and Xiang, Xi and Que, Maofei and Yang, Yuedong and Chuan, Mu},
+  journal = {arXiv preprint arXiv:2612.32767},
+  year    = {2026}
 }
 ```
