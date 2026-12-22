@@ -2,11 +2,13 @@
   <h3>Learning to See from Chains of Thought<br>Selective Visual Updates for Multimodal Continual Pre-training</h3>
   <p><a href="https://github.com/AllSpark-Research"><strong>AllSpark Research</strong></a> · Official implementation</p>
   <p>
+    <a href="https://arxiv.org/abs/2612.32767"><img src="https://img.shields.io/badge/arXiv-2612.32767-B31B1B?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv:2612.32767"></a>
     <a href="https://huggingface.co/AllSpark-Research/VS-Jev"><img src="https://img.shields.io/badge/Hugging%20Face-VS--Jev--2B-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Download VS-Jev-2B weights on Hugging Face"></a>
     <a href="./training/train.sh"><img src="https://img.shields.io/badge/Training-Qwen3.5%209B%20%7C%2035B--A3B-17365D?style=for-the-badge" alt="Qwen3.5 9B and 35B-A3B training"></a>
     <a href="./data/"><img src="https://img.shields.io/badge/Data-100%20labeled%20examples-087F73?style=for-the-badge" alt="100 labeled examples"></a>
   </p>
   <p>
+    <a href="https://arxiv.org/pdf/2612.32767">Paper (PDF)</a> ·
     <a href="#results">Results</a> ·
     <a href="#how-it-works">Method</a> ·
     <a href="#quick-start">Quick start</a> ·
@@ -182,13 +184,16 @@ For new inputs, use one JSON object per line with `question`, `trace`, and an `i
 
 ## Citation
 
-If you use VS-CPT in your research, please cite the technical report.
+If you use VS-CPT in your research, please cite [our paper](https://arxiv.org/abs/2612.32767).
 
 ```bibtex
-@techreport{allspark2026vscpt,
-  title       = {Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training},
-  author      = {{AllSpark Team}},
-  institution = {AllSpark Research},
-  year        = {2026}
+@misc{xie2026learningchainsthoughtselective,
+  title = {Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training},
+  author = {Jiancong Xie and Shijun Wan and Jiaohao Xu and Yahui Liu and Fan Gao and Hui Zhang and Dongyang Ma and Jiaqi Feng and Hongxiang Jiang and Qixiong Wang and Xi Xiang and Maofei Que and Yuedong Yang and Mu Chuan},
+  year = {2026},
+  eprint = {2612.32767},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.32767},
 }
 ```
